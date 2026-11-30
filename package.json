@@ -1,0 +1,30 @@
+{
+  "name": "certification-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "^22.18.0 || >=24" },
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validate:publication && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "test:e2e": "playwright test",
+    "validate:snapshot": "node scripts/validate-snapshot.ts",
+    "validate:publication": "node scripts/validate-snapshot.ts --publication"
+  },
+  "dependencies": {
+    "chart.js": "4.5.1",
+    "naive-ui": "2.43.2",
+    "vue": "3.5.45",
+    "vue-chartjs": "5.3.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.62.1",
+    "@vitejs/plugin-vue": "6.0.7",
+    "typescript": "5.9.3",
+    "vite": "8.3.7",
+    "vue-tsc": "3.3.14"
+  }
+}
