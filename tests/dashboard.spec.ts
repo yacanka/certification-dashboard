@@ -12,6 +12,20 @@ test('opens the published snapshot, switches projects and focuses on scoped data
   await page.goto('./')
   await expect(page.getByRole('heading', { name: 'Certification Dashboard' })).toBeVisible()
   await expect(page.locator('time')).toHaveText('30.11.2026 04:30')
+  const first = page.getByRole('link', { name: 'Proje 01', exact: true })
+  await expect(page.locator('.project-card')).toHaveCount(2)
+  await expect
+    .poll(() => first.locator('img').evaluate((img) => (img as HTMLImageElement).naturalWidth))
+    .toBeGreaterThan(0)
+  const artwork = await first.locator('img').getAttribute('src')
+  await expect(page.getByRole('link', { name: 'Proje 02' }).locator('img')).toHaveAttribute(
+    'src',
+    artwork!
+  )
+  await first.press('Enter')
+  await expect(
+    page.getByRole('heading', { name: 'Proje 01 · Certification Dashboard' })
+  ).toBeFocused()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Tüm paneller · 5 belge')
   await expect(page.getByRole('img', { name: 'Burndown grafiği' })).toBeVisible()
 
@@ -24,7 +38,9 @@ test('opens the published snapshot, switches projects and focuses on scoped data
   await page.getByRole('button', { name: 'Panel 01 · ATA Grubu 01', exact: true }).click()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Panel 01 · ATA Grubu 01 · 2 belge')
 
-  await page.getByRole('combobox', { name: 'Proje' }).selectOption({ label: 'Proje 02' })
+  await page.getByRole('link', { name: 'Proje seçimi' }).click()
+  await expect(first).toBeFocused()
+  await page.getByRole('link', { name: 'Proje 02' }).click()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Tüm paneller · 1 belge')
   await expect(page.getByRole('button', { name: 'Atanmamış', exact: true })).toBeVisible()
   expect(errors).toEqual([])
@@ -43,6 +59,7 @@ test('shows a missing snapshot and can retry a failed load', async ({ page }) =>
   await page.unroute(snapshotPath)
   await page.route(snapshotPath, (route) => route.fulfill({ json: syntheticSnapshot() }))
   await page.getByRole('button', { name: 'Tekrar dene' }).click()
+  await page.getByRole('link', { name: 'Proje 01' }).click()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Tüm paneller · 5 belge')
 })
 
@@ -69,6 +86,8 @@ test('preserves the layout and panel interaction in mobile dark mode', async ({ 
   await page.route(snapshotPath, (route) => route.fulfill({ json: syntheticSnapshot() }))
   await page.goto('./')
   await expect(page.locator('.site')).toHaveCSS('color-scheme', 'dark')
+  expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375)
+  await page.getByRole('link', { name: 'Proje 01' }).click()
   await expect(page.getByRole('img', { name: 'CAT dağılım grafiği' })).toBeVisible()
   await page.getByRole('button', { name: 'Panel 02', exact: true }).click()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Panel 02 · 3 belge')

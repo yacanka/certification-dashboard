@@ -1,6 +1,15 @@
 <script setup lang="ts">
-import { computed, defineAsyncComponent, onMounted, ref, shallowRef } from 'vue'
+import {
+  computed,
+  defineAsyncComponent,
+  nextTick,
+  onMounted,
+  onUnmounted,
+  ref,
+  shallowRef
+} from 'vue'
 import { NAlert, NButton, NEmpty, NSpin, useThemeVars } from 'naive-ui'
+import ProjectPicker from './ProjectPicker.vue'
 import PanelBreakdown from './PanelBreakdown.vue'
 import { ataLabel, formatTimestamp, integer, panelLabel, projectLabel } from './presentation'
 import {
@@ -21,13 +30,6 @@ const selectedRow = shallowRef<PanelRow | null>(null)
 const state = ref<'loading' | 'missing' | 'error' | 'ready'>('loading')
 const errorMessage = ref('')
 
-const projectOptions = computed(
-  () =>
-    snapshot.value?.projects.map(({ id }) => ({
-      label: projectLabel(id),
-      value: id
-    })) ?? []
-)
 const project = computed(() => snapshot.value?.projects.find(({ id }) => id === selection.value))
 const analytics = computed(() => selectedRow.value?.analytics ?? project.value?.analytics)
 const stamp = computed(() => (snapshot.value ? formatTimestamp(snapshot.value.generated_at) : ''))
@@ -49,14 +51,18 @@ const tokens = computed(() => ({
   '--primary': theme.value.primaryColor
 }))
 
-function changeProject(id: string) {
-  selection.value = id
+async function readLocation() {
+  const previous = selection.value
+  const id = window.location.hash.slice(1)
+  selection.value = snapshot.value?.projects.find((item) => item.id === id)?.id ?? ''
   mode.value = 'panel'
   selectedRow.value = null
-}
-
-function selectProject(event: Event) {
-  if (event.target instanceof HTMLSelectElement) changeProject(event.target.value)
+  await nextTick()
+  if (selection.value) {
+    document.getElementById('project-title')?.focus()
+  } else if (previous) {
+    document.querySelector<HTMLAnchorElement>(`.project-card[href="#${previous}"]`)?.focus()
+  }
 }
 
 function changeMode(value: 'panel' | 'ata') {
@@ -91,35 +97,29 @@ async function loadSnapshot() {
       state.value = 'error'
       return
     }
-    changeProject(snapshot.value.projects[0]?.id ?? '')
     state.value = 'ready'
+    await readLocation()
   } catch {
     errorMessage.value = 'Dashboard verisi yüklenemedi.'
     state.value = 'error'
   }
 }
 
-onMounted(() => void loadSnapshot())
+onMounted(() => {
+  window.addEventListener('hashchange', readLocation)
+  void loadSnapshot()
+})
+onUnmounted(() => window.removeEventListener('hashchange', readLocation))
 </script>
 
 <template>
   <main class="site" :style="tokens">
     <div class="workspace">
-      <header class="site-header">
-        <div>
-          <h1>Certification Dashboard</h1>
-          <p v-if="state === 'ready' && snapshot">
-            Rapor tarihi <time :datetime="snapshot.generated_at">{{ stamp }}</time>
-          </p>
-        </div>
-        <div v-if="state === 'ready' && projectOptions.length" class="project-picker">
-          <label for="project-picker">Proje</label>
-          <select id="project-picker" :value="selection" @change="selectProject">
-            <option v-for="option in projectOptions" :key="option.value" :value="option.value">
-              {{ option.label }}
-            </option>
-          </select>
-        </div>
+      <header v-if="project || state !== 'ready' || !snapshot?.projects.length" class="site-header">
+        <h1 id="project-title" tabindex="-1">
+          {{ project ? projectLabel(project.id) + ' · ' : '' }}Certification Dashboard
+        </h1>
+        <NButton v-if="project" tag="a" href="#" tertiary>Proje seçimi</NButton>
       </header>
 
       <div v-if="state === 'loading'" class="state-panel" role="status">
@@ -133,10 +133,19 @@ onMounted(() => void loadSnapshot())
         <p class="error-message">{{ errorMessage }}</p>
         <NButton size="small" @click="loadSnapshot">Tekrar dene</NButton>
       </NAlert>
-      <div v-else-if="!project || !analytics" class="state-panel">
+      <div v-else-if="!snapshot?.projects.length" class="state-panel">
         <NEmpty description="Yayımlanan dosyada proje bulunmuyor." />
       </div>
+      <ProjectPicker v-else-if="!project || !analytics" :projects="snapshot.projects" />
       <template v-else>
+        <div class="scope-line">
+          <p aria-label="Grafik kapsamı" aria-live="polite">
+            {{ focusedPanel }} · {{ integer.format(analytics.total) }} belge
+          </p>
+          <NButton v-if="selectedRow" size="small" @click="selectedRow = null"
+            >Seçimi temizle</NButton
+          >
+        </div>
         <PanelBreakdown
           :project="project"
           :mode="mode"
@@ -145,17 +154,12 @@ onMounted(() => void loadSnapshot())
           @update:mode="changeMode"
         />
         <section class="chart-section" aria-label="Grafikler">
-          <div class="scope-line">
-            <p aria-label="Grafik kapsamı" aria-live="polite">
-              {{ focusedPanel }} · {{ integer.format(analytics.total) }} belge
-            </p>
-            <NButton v-if="selectedRow" size="small" @click="selectedRow = null"
-              >Seçimi temizle</NButton
-            >
-          </div>
           <Charts :analytics="analytics" :statuses="project.statuses" />
         </section>
       </template>
+      <p v-if="state === 'ready' && snapshot" class="report-stamp">
+        Rapor tarihi <time :datetime="snapshot.generated_at">{{ stamp }}</time>
+      </p>
     </div>
   </main>
 </template>

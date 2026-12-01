@@ -2,6 +2,8 @@
 
 This read-only dashboard shows Certification project charts and Panel/ATA breakdowns
 from an anonymized AW Center JSON export. It loads the published file when opened.
+Select a project card to open its aggregate charts. Every card uses the same mountain
+image and its public project alias. Use **Proje seçimi** to return to the cards.
 Project and panel aliases are local to each export and can change between updates.
 
 [Open the dashboard](https://yacanka.github.io/certification-dashboard/)

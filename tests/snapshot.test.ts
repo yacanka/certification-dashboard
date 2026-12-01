@@ -37,3 +37,14 @@ test('rejects malformed aliases, invalid dates and invalid numeric data', () => 
   count.projects[0].analytics.total = -1
   assert.throws(() => parseSnapshot(count), /invalid/i)
 })
+
+test('rejects identifying fields before publication', () => {
+  for (const extra of [{ name: 'project name' }, { family: 'family' }, { documents: [] }]) {
+    const snapshot = syntheticSnapshot()
+    Object.assign(snapshot.projects[0], extra)
+    assert.throws(() => parseSnapshot(snapshot), /invalid/i)
+  }
+  const snapshot = syntheticSnapshot()
+  Object.assign(snapshot.projects[0].analytics, { document_no: 'DOC-01' })
+  assert.throws(() => parseSnapshot(snapshot), /invalid/i)
+})
