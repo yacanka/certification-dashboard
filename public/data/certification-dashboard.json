@@ -1,0 +1,7321 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-30T06:21:04.793572+00:00",
+  "projects": [
+    {
+      "id": "project-01",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-02",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-03",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-04",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-05",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-06",
+      "statuses": [
+        "authority_approved",
+        "authority_review",
+        "to_be_issued",
+        "to_be_re-submitted",
+        "to_be_updated",
+        "unknown",
+        "status-01",
+        "status-02",
+        "status-03"
+      ],
+      "analytics": {
+        "total": 87,
+        "chart_status_counts": {
+          "authority_approved": 19,
+          "authority_review": 1,
+          "delayed": 49,
+          "expected": 7,
+          "to_be_re-submitted": 10,
+          "to_be_updated": 1
+        },
+        "cat_counts": {
+          "cat-01": 50,
+          "cat-02": 35,
+          "cat-03": 2
+        },
+        "publication": {
+          "issued": {
+            "total": 31,
+            "status_counts": {
+              "authority_approved": 19,
+              "authority_review": 1,
+              "to_be_re-submitted": 10,
+              "to_be_updated": 1
+            }
+          },
+          "not_issued": {
+            "total": 56,
+            "status_counts": {
+              "delayed": 49,
+              "expected": 7
+            }
+          }
+        },
+        "unissued_moc_counts": {
+          "moc-01": 16,
+          "moc-02": 6,
+          "moc-03": 5,
+          "moc-04": 5,
+          "moc-05": 3,
+          "moc-06": 5,
+          "moc-07": 7,
+          "moc-08": 5,
+          "moc-09": 4
+        },
+        "timeline": {
+          "scheduled": [
+            {
+              "x": "2024-11-25",
+              "y": 85
+            },
+            {
+              "x": "2024-12-14",
+              "y": 83
+            },
+            {
+              "x": "2024-12-20",
+              "y": 73
+            },
+            {
+              "x": "2024-12-27",
+              "y": 68
+            },
+            {
+              "x": "2025-01-15",
+              "y": 66
+            },
+            {
+              "x": "2025-01-31",
+              "y": 64
+            },
+            {
+              "x": "2025-02-04",
+              "y": 63
+            },
+            {
+              "x": "2025-02-10",
+              "y": 61
+            },
+            {
+              "x": "2025-02-15",
+              "y": 60
+            },
+            {
+              "x": "2025-03-15",
+              "y": 57
+            },
+            {
+              "x": "2025-04-15",
+              "y": 55
+            },
+            {
+              "x": "2025-05-30",
+              "y": 53
+            },
+            {
+              "x": "2025-06-10",
+              "y": 51
+            },
+            {
+              "x": "2025-06-30",
+              "y": 34
+            },
+            {
+              "x": "2025-07-01",
+              "y": 33
+            },
+            {
+              "x": "2025-07-10",
+              "y": 30
+            },
+            {
+              "x": "2025-07-15",
+              "y": 29
+            },
+            {
+              "x": "2025-07-18",
+              "y": 27
+            },
+            {
+              "x": "2025-07-31",
+              "y": 25
+            },
+            {
+              "x": "2025-08-01",
+              "y": 24
+            },
+            {
+              "x": "2025-08-31",
+              "y": 18
+            },
+            {
+              "x": "2025-11-15",
+              "y": 17
+            },
+            {
+              "x": "2025-12-15",
+              "y": 16
+            },
+            {
+              "x": "2025-12-27",
+              "y": 14
+            },
+            {
+              "x": "2025-12-31",
+              "y": 13
+            },
+            {
+              "x": "2026-02-15",
+              "y": 10
+            },
+            {
+              "x": "2026-06-01",
+              "y": 7
+            },
+            {
+              "x": "2026-10-26",
+              "y": 0
+            }
+          ],
+          "revised_scheduled": [
+            {
+              "x": "2024-11-25",
+              "y": 86
+            },
+            {
+              "x": "2024-12-13",
+              "y": 85
+            },
+            {
+              "x": "2024-12-14",
+              "y": 84
+            },
+            {
+              "x": "2024-12-18",
+              "y": 83
+            },
+            {
+              "x": "2024-12-20",
+              "y": 80
+            },
+            {
+              "x": "2024-12-27",
+              "y": 79
+            },
+            {
+              "x": "2025-01-07",
+              "y": 78
+            },
+            {
+              "x": "2025-01-15",
+              "y": 77
+            },
+            {
+              "x": "2025-02-04",
+              "y": 76
+            },
+            {
+              "x": "2025-02-10",
+              "y": 74
+            },
+            {
+              "x": "2025-02-28",
+              "y": 73
+            },
+            {
+              "x": "2025-06-30",
+              "y": 69
+            },
+            {
+              "x": "2025-07-01",
+              "y": 67
+            },
+            {
+              "x": "2025-12-15",
+              "y": 66
+            },
+            {
+              "x": "2026-01-29",
+              "y": 65
+            },
+            {
+              "x": "2026-02-10",
+              "y": 64
+            },
+            {
+              "x": "2026-02-15",
+              "y": 63
+            },
+            {
+              "x": "2026-03-12",
+              "y": 61
+            },
+            {
+              "x": "2026-03-13",
+              "y": 60
+            },
+            {
+              "x": "2026-03-28",
+              "y": 54
+            },
+            {
+              "x": "2026-03-30",
+              "y": 53
+            },
+            {
+              "x": "2026-04-04",
+              "y": 52
+            },
+            {
+              "x": "2026-04-15",
+              "y": 51
+            },
+            {
+              "x": "2026-05-01",
+              "y": 50
+            },
+            {
+              "x": "2026-05-07",
+              "y": 49
+            },
+            {
+              "x": "2026-05-15",
+              "y": 48
+            },
+            {
+              "x": "2026-06-05",
+              "y": 47
+            },
+            {
+              "x": "2026-06-08",
+              "y": 46
+            },
+            {
+              "x": "2026-06-15",
+              "y": 44
+            },
+            {
+              "x": "2026-06-28",
+              "y": 43
+            },
+            {
+              "x": "2026-06-30",
+              "y": 42
+            },
+            {
+              "x": "2026-07-01",
+              "y": 37
+            },
+            {
+              "x": "2026-08-01",
+              "y": 36
+            },
+            {
+              "x": "2026-08-03",
+              "y": 34
+            },
+            {
+              "x": "2026-08-10",
+              "y": 32
+            },
+            {
+              "x": "2026-08-28",
+              "y": 31
+            },
+            {
+              "x": "2026-09-15",
+              "y": 28
+            },
+            {
+              "x": "2026-09-25",
+              "y": 24
+            },
+            {
+              "x": "2026-09-28",
+              "y": 22
+            },
+            {
+              "x": "2026-09-30",
+              "y": 21
+            },
+            {
+              "x": "2026-10-15",
+              "y": 20
+            },
+            {
+              "x": "2026-10-26",
+              "y": 9
+            },
+            {
+              "x": "2026-10-30",
+              "y": 7
+            },
+            {
+              "x": "2026-12-15",
+              "y": 2
+            },
+            {
+              "x": "2026-12-25",
+              "y": 0
+            }
+          ],
+          "actual": [
+            {
+              "x": "2024-12-13",
+              "y": 86
+            },
+            {
+              "x": "2024-12-14",
+              "y": 85
+            },
+            {
+              "x": "2024-12-18",
+              "y": 84
+            },
+            {
+              "x": "2024-12-27",
+              "y": 83
+            },
+            {
+              "x": "2025-01-07",
+              "y": 82
+            },
+            {
+              "x": "2025-02-28",
+              "y": 81
+            },
+            {
+              "x": "2025-03-17",
+              "y": 80
+            },
+            {
+              "x": "2025-05-12",
+              "y": 79
+            },
+            {
+              "x": "2025-06-18",
+              "y": 78
+            },
+            {
+              "x": "2025-06-30",
+              "y": 77
+            },
+            {
+              "x": "2025-07-01",
+              "y": 76
+            },
+            {
+              "x": "2025-07-28",
+              "y": 74
+            },
+            {
+              "x": "2025-11-07",
+              "y": 73
+            },
+            {
+              "x": "2025-11-10",
+              "y": 72
+            },
+            {
+              "x": "2025-12-15",
+              "y": 70
+            },
+            {
+              "x": "2026-01-29",
+              "y": 69
+            },
+            {
+              "x": "2026-02-10",
+              "y": 67
+            },
+            {
+              "x": "2026-03-13",
+              "y": 66
+            },
+            {
+              "x": "2026-03-26",
+              "y": 65
+            },
+            {
+              "x": "2026-03-27",
+              "y": 63
+            },
+            {
+              "x": "2026-03-28",
+              "y": 62
+            },
+            {
+              "x": "2026-04-28",
+              "y": 61
+            },
+            {
+              "x": "2026-06-25",
+              "y": 60
+            },
+            {
+              "x": "2026-07-02",
+              "y": 58
+            },
+            {
+              "x": "2026-07-29",
+              "y": 57
+            },
+            {
+              "x": "2026-09-02",
+              "y": 56
+            },
+            {
+              "x": "2026-11-30",
+              "y": 56
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 56
+            }
+          ],
+          "last_actual": {
+            "x": "2026-09-02",
+            "y": 56
+          }
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 80,
+            "percentage": 92
+          },
+          "actual": {
+            "filled": 31,
+            "percentage": 36
+          },
+          "approved": {
+            "filled": 19,
+            "percentage": 22
+          }
+        }
+      },
+      "panels": [
+        {
+          "id": "row-01",
+          "panel": "panel-01",
+          "ata": [],
+          "analytics": {
+            "total": 5,
+            "chart_status_counts": {
+              "delayed": 5
+            },
+            "cat_counts": {
+              "cat-01": 5
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 5,
+                "status_counts": {
+                  "delayed": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-04": 3,
+              "moc-07": 1,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-03-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-03",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-02",
+          "panel": "panel-02",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "authority_approved": 1,
+              "delayed": 3,
+              "to_be_re-submitted": 2,
+              "to_be_updated": 1
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-02": 5
+            },
+            "publication": {
+              "issued": {
+                "total": 4,
+                "status_counts": {
+                  "authority_approved": 1,
+                  "to_be_re-submitted": 2,
+                  "to_be_updated": 1
+                }
+              },
+              "not_issued": {
+                "total": 3,
+                "status_counts": {
+                  "delayed": 3
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1,
+              "moc-06": 1,
+              "moc-07": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 2
+                },
+                {
+                  "x": "2025-01-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2025-01-07",
+                  "y": 5
+                },
+                {
+                  "x": "2025-01-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-01-07",
+                  "y": 6
+                },
+                {
+                  "x": "2025-07-28",
+                  "y": 5
+                },
+                {
+                  "x": "2025-11-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-03-27",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "last_actual": {
+                "x": "2026-03-27",
+                "y": 3
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 7,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 4,
+                "percentage": 57
+              },
+              "approved": {
+                "filled": 1,
+                "percentage": 14
+              }
+            }
+          }
+        },
+        {
+          "id": "row-03",
+          "panel": "panel-03",
+          "ata": [],
+          "analytics": {
+            "total": 11,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "delayed": 5,
+              "expected": 1,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 7,
+              "cat-02": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 5,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-07": 1,
+              "moc-08": 1,
+              "moc-09": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-02-04",
+                  "y": 10
+                },
+                {
+                  "x": "2025-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2025-06-10",
+                  "y": 6
+                },
+                {
+                  "x": "2025-07-10",
+                  "y": 3
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-02-04",
+                  "y": 10
+                },
+                {
+                  "x": "2025-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2026-02-10",
+                  "y": 7
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 5
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-12-25",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-03-17",
+                  "y": 10
+                },
+                {
+                  "x": "2026-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-02",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-02",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 91
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 45
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 36
+              }
+            }
+          }
+        },
+        {
+          "id": "row-04",
+          "panel": "panel-04",
+          "ata": [],
+          "analytics": {
+            "total": 20,
+            "chart_status_counts": {
+              "authority_approved": 2,
+              "authority_review": 1,
+              "delayed": 13,
+              "expected": 1,
+              "to_be_re-submitted": 3
+            },
+            "cat_counts": {
+              "cat-01": 11,
+              "cat-02": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 6,
+                "status_counts": {
+                  "authority_approved": 2,
+                  "authority_review": 1,
+                  "to_be_re-submitted": 3
+                }
+              },
+              "not_issued": {
+                "total": 14,
+                "status_counts": {
+                  "delayed": 13,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-02": 2,
+              "moc-03": 3,
+              "moc-05": 2,
+              "moc-06": 2,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 19
+                },
+                {
+                  "x": "2025-01-31",
+                  "y": 17
+                },
+                {
+                  "x": "2025-02-15",
+                  "y": 16
+                },
+                {
+                  "x": "2025-04-15",
+                  "y": 15
+                },
+                {
+                  "x": "2025-05-30",
+                  "y": 14
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 12
+                },
+                {
+                  "x": "2025-07-18",
+                  "y": 10
+                },
+                {
+                  "x": "2025-07-31",
+                  "y": 8
+                },
+                {
+                  "x": "2025-08-01",
+                  "y": 7
+                },
+                {
+                  "x": "2025-08-31",
+                  "y": 1
+                },
+                {
+                  "x": "2025-12-31",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-18",
+                  "y": 19
+                },
+                {
+                  "x": "2025-02-28",
+                  "y": 18
+                },
+                {
+                  "x": "2025-07-01",
+                  "y": 17
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 13
+                },
+                {
+                  "x": "2026-03-30",
+                  "y": 12
+                },
+                {
+                  "x": "2026-04-04",
+                  "y": 11
+                },
+                {
+                  "x": "2026-06-05",
+                  "y": 10
+                },
+                {
+                  "x": "2026-06-15",
+                  "y": 9
+                },
+                {
+                  "x": "2026-08-28",
+                  "y": 8
+                },
+                {
+                  "x": "2026-09-25",
+                  "y": 4
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 3
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 1
+                },
+                {
+                  "x": "2026-12-25",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2024-12-18",
+                  "y": 19
+                },
+                {
+                  "x": "2025-02-28",
+                  "y": 18
+                },
+                {
+                  "x": "2025-07-01",
+                  "y": 17
+                },
+                {
+                  "x": "2026-03-26",
+                  "y": 16
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 15
+                },
+                {
+                  "x": "2026-06-25",
+                  "y": 14
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 14
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 14
+                }
+              ],
+              "last_actual": {
+                "x": "2026-06-25",
+                "y": 14
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 19,
+                "percentage": 95
+              },
+              "actual": {
+                "filled": 6,
+                "percentage": 30
+              },
+              "approved": {
+                "filled": 2,
+                "percentage": 10
+              }
+            }
+          }
+        },
+        {
+          "id": "row-05",
+          "panel": "panel-05",
+          "ata": [],
+          "analytics": {
+            "total": 6,
+            "chart_status_counts": {
+              "delayed": 1,
+              "expected": 5
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-02": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 1,
+                  "expected": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-04-15",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-09-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-12-15",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 1,
+                "percentage": 17
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-06",
+          "panel": "panel-06",
+          "ata": [],
+          "analytics": {
+            "total": 10,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "delayed": 5,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-02": 6,
+              "cat-03": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 5,
+                "status_counts": {
+                  "delayed": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1,
+              "moc-06": 1,
+              "moc-07": 1,
+              "moc-08": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 3
+                },
+                {
+                  "x": "2025-12-27",
+                  "y": 1
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 9
+                },
+                {
+                  "x": "2026-01-29",
+                  "y": 8
+                },
+                {
+                  "x": "2026-03-12",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-13",
+                  "y": 5
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-06-08",
+                  "y": 2
+                },
+                {
+                  "x": "2026-06-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-06-18",
+                  "y": 9
+                },
+                {
+                  "x": "2026-01-29",
+                  "y": 8
+                },
+                {
+                  "x": "2026-03-13",
+                  "y": 7
+                },
+                {
+                  "x": "2026-03-27",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-02",
+                  "y": 5
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "last_actual": {
+                "x": "2026-09-02",
+                "y": 5
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 50
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 40
+              }
+            }
+          }
+        },
+        {
+          "id": "row-07",
+          "panel": "panel-07",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "authority_approved": 7,
+              "delayed": 1,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 8,
+                "status_counts": {
+                  "authority_approved": 7,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 1,
+                "status_counts": {
+                  "delayed": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-13",
+                  "y": 8
+                },
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2024-12-13",
+                  "y": 8
+                },
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 6
+                },
+                {
+                  "x": "2025-05-12",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 4
+                },
+                {
+                  "x": "2025-07-28",
+                  "y": 3
+                },
+                {
+                  "x": "2025-11-07",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 1
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 1
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-15",
+                "y": 1
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 9,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 8,
+                "percentage": 89
+              },
+              "approved": {
+                "filled": 7,
+                "percentage": 78
+              }
+            }
+          }
+        },
+        {
+          "id": "row-08",
+          "panel": "panel-08",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "delayed": 7,
+              "to_be_re-submitted": 2
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-02": 6
+            },
+            "publication": {
+              "issued": {
+                "total": 2,
+                "status_counts": {
+                  "to_be_re-submitted": 2
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 2,
+              "moc-02": 2,
+              "moc-03": 1,
+              "moc-05": 1,
+              "moc-07": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-11-25",
+                  "y": 7
+                },
+                {
+                  "x": "2025-05-30",
+                  "y": 6
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-11-25",
+                  "y": 8
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 7
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 6
+                },
+                {
+                  "x": "2026-05-07",
+                  "y": 5
+                },
+                {
+                  "x": "2026-06-28",
+                  "y": 4
+                },
+                {
+                  "x": "2026-06-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 1
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-28",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-29",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-29",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 9,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 2,
+                "percentage": 22
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-09",
+          "panel": "panel-09",
+          "ata": [],
+          "analytics": {
+            "total": 2,
+            "chart_status_counts": {
+              "delayed": 2
+            },
+            "cat_counts": {
+              "cat-01": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 2,
+                "status_counts": {
+                  "delayed": 2
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-03": 1,
+              "moc-06": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-06-30",
+                  "y": 1
+                },
+                {
+                  "x": "2025-07-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-01",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 2,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-10",
+          "panel": "panel-10",
+          "ata": [],
+          "analytics": {
+            "total": 8,
+            "chart_status_counts": {
+              "authority_approved": 1,
+              "delayed": 7
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-02": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 1,
+                "status_counts": {
+                  "authority_approved": 1
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-07": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-07-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-07-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-12-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-15",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 8,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 1,
+                "percentage": 12
+              },
+              "approved": {
+                "filled": 1,
+                "percentage": 12
+              }
+            }
+          }
+        }
+      ],
+      "panel_groups": [
+        {
+          "id": "panel-01",
+          "panel": "panel-01",
+          "ata": [],
+          "analytics": {
+            "total": 5,
+            "chart_status_counts": {
+              "delayed": 5
+            },
+            "cat_counts": {
+              "cat-01": 5
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 5,
+                "status_counts": {
+                  "delayed": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-04": 3,
+              "moc-07": 1,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-03-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-03",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-02",
+          "panel": "panel-02",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "authority_approved": 1,
+              "delayed": 3,
+              "to_be_re-submitted": 2,
+              "to_be_updated": 1
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-02": 5
+            },
+            "publication": {
+              "issued": {
+                "total": 4,
+                "status_counts": {
+                  "authority_approved": 1,
+                  "to_be_re-submitted": 2,
+                  "to_be_updated": 1
+                }
+              },
+              "not_issued": {
+                "total": 3,
+                "status_counts": {
+                  "delayed": 3
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1,
+              "moc-06": 1,
+              "moc-07": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 2
+                },
+                {
+                  "x": "2025-01-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2025-01-07",
+                  "y": 5
+                },
+                {
+                  "x": "2025-01-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-01-07",
+                  "y": 6
+                },
+                {
+                  "x": "2025-07-28",
+                  "y": 5
+                },
+                {
+                  "x": "2025-11-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-03-27",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "last_actual": {
+                "x": "2026-03-27",
+                "y": 3
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 7,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 4,
+                "percentage": 57
+              },
+              "approved": {
+                "filled": 1,
+                "percentage": 14
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-03",
+          "panel": "panel-03",
+          "ata": [],
+          "analytics": {
+            "total": 11,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "delayed": 5,
+              "expected": 1,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 7,
+              "cat-02": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 5,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-07": 1,
+              "moc-08": 1,
+              "moc-09": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-02-04",
+                  "y": 10
+                },
+                {
+                  "x": "2025-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2025-06-10",
+                  "y": 6
+                },
+                {
+                  "x": "2025-07-10",
+                  "y": 3
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-02-04",
+                  "y": 10
+                },
+                {
+                  "x": "2025-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2026-02-10",
+                  "y": 7
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 5
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-12-25",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-03-17",
+                  "y": 10
+                },
+                {
+                  "x": "2026-02-10",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-02",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-02",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 91
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 45
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 36
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-04",
+          "panel": "panel-04",
+          "ata": [],
+          "analytics": {
+            "total": 20,
+            "chart_status_counts": {
+              "authority_approved": 2,
+              "authority_review": 1,
+              "delayed": 13,
+              "expected": 1,
+              "to_be_re-submitted": 3
+            },
+            "cat_counts": {
+              "cat-01": 11,
+              "cat-02": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 6,
+                "status_counts": {
+                  "authority_approved": 2,
+                  "authority_review": 1,
+                  "to_be_re-submitted": 3
+                }
+              },
+              "not_issued": {
+                "total": 14,
+                "status_counts": {
+                  "delayed": 13,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-02": 2,
+              "moc-03": 3,
+              "moc-05": 2,
+              "moc-06": 2,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 19
+                },
+                {
+                  "x": "2025-01-31",
+                  "y": 17
+                },
+                {
+                  "x": "2025-02-15",
+                  "y": 16
+                },
+                {
+                  "x": "2025-04-15",
+                  "y": 15
+                },
+                {
+                  "x": "2025-05-30",
+                  "y": 14
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 12
+                },
+                {
+                  "x": "2025-07-18",
+                  "y": 10
+                },
+                {
+                  "x": "2025-07-31",
+                  "y": 8
+                },
+                {
+                  "x": "2025-08-01",
+                  "y": 7
+                },
+                {
+                  "x": "2025-08-31",
+                  "y": 1
+                },
+                {
+                  "x": "2025-12-31",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-18",
+                  "y": 19
+                },
+                {
+                  "x": "2025-02-28",
+                  "y": 18
+                },
+                {
+                  "x": "2025-07-01",
+                  "y": 17
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 13
+                },
+                {
+                  "x": "2026-03-30",
+                  "y": 12
+                },
+                {
+                  "x": "2026-04-04",
+                  "y": 11
+                },
+                {
+                  "x": "2026-06-05",
+                  "y": 10
+                },
+                {
+                  "x": "2026-06-15",
+                  "y": 9
+                },
+                {
+                  "x": "2026-08-28",
+                  "y": 8
+                },
+                {
+                  "x": "2026-09-25",
+                  "y": 4
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 3
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 1
+                },
+                {
+                  "x": "2026-12-25",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2024-12-18",
+                  "y": 19
+                },
+                {
+                  "x": "2025-02-28",
+                  "y": 18
+                },
+                {
+                  "x": "2025-07-01",
+                  "y": 17
+                },
+                {
+                  "x": "2026-03-26",
+                  "y": 16
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 15
+                },
+                {
+                  "x": "2026-06-25",
+                  "y": 14
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 14
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 14
+                }
+              ],
+              "last_actual": {
+                "x": "2026-06-25",
+                "y": 14
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 19,
+                "percentage": 95
+              },
+              "actual": {
+                "filled": 6,
+                "percentage": 30
+              },
+              "approved": {
+                "filled": 2,
+                "percentage": 10
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-05",
+          "panel": "panel-05",
+          "ata": [],
+          "analytics": {
+            "total": 6,
+            "chart_status_counts": {
+              "delayed": 1,
+              "expected": 5
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-02": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 1,
+                  "expected": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-04-15",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-09-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-12-15",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 1,
+                "percentage": 17
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-06",
+          "panel": "panel-06",
+          "ata": [],
+          "analytics": {
+            "total": 10,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "delayed": 5,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-02": 6,
+              "cat-03": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 5,
+                "status_counts": {
+                  "delayed": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1,
+              "moc-06": 1,
+              "moc-07": 1,
+              "moc-08": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 3
+                },
+                {
+                  "x": "2025-12-27",
+                  "y": 1
+                },
+                {
+                  "x": "2026-02-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-20",
+                  "y": 9
+                },
+                {
+                  "x": "2026-01-29",
+                  "y": 8
+                },
+                {
+                  "x": "2026-03-12",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-13",
+                  "y": 5
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-06-08",
+                  "y": 2
+                },
+                {
+                  "x": "2026-06-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-06-18",
+                  "y": 9
+                },
+                {
+                  "x": "2026-01-29",
+                  "y": 8
+                },
+                {
+                  "x": "2026-03-13",
+                  "y": 7
+                },
+                {
+                  "x": "2026-03-27",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-02",
+                  "y": 5
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 5
+                }
+              ],
+              "last_actual": {
+                "x": "2026-09-02",
+                "y": 5
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 50
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 40
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-07",
+          "panel": "panel-07",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "authority_approved": 7,
+              "delayed": 1,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 8,
+                "status_counts": {
+                  "authority_approved": 7,
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 1,
+                "status_counts": {
+                  "delayed": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-12-13",
+                  "y": 8
+                },
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-20",
+                  "y": 6
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2024-12-13",
+                  "y": 8
+                },
+                {
+                  "x": "2024-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2024-12-27",
+                  "y": 6
+                },
+                {
+                  "x": "2025-05-12",
+                  "y": 5
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 4
+                },
+                {
+                  "x": "2025-07-28",
+                  "y": 3
+                },
+                {
+                  "x": "2025-11-07",
+                  "y": 2
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 1
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 1
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-15",
+                "y": 1
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 9,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 8,
+                "percentage": 89
+              },
+              "approved": {
+                "filled": 7,
+                "percentage": 78
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-08",
+          "panel": "panel-08",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "delayed": 7,
+              "to_be_re-submitted": 2
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-02": 6
+            },
+            "publication": {
+              "issued": {
+                "total": 2,
+                "status_counts": {
+                  "to_be_re-submitted": 2
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 2,
+              "moc-02": 2,
+              "moc-03": 1,
+              "moc-05": 1,
+              "moc-07": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2024-11-25",
+                  "y": 7
+                },
+                {
+                  "x": "2025-05-30",
+                  "y": 6
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2024-11-25",
+                  "y": 8
+                },
+                {
+                  "x": "2025-06-30",
+                  "y": 7
+                },
+                {
+                  "x": "2026-03-28",
+                  "y": 6
+                },
+                {
+                  "x": "2026-05-07",
+                  "y": 5
+                },
+                {
+                  "x": "2026-06-28",
+                  "y": 4
+                },
+                {
+                  "x": "2026-06-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 1
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-28",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-29",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-29",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 9,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 2,
+                "percentage": 22
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-09",
+          "panel": "panel-09",
+          "ata": [],
+          "analytics": {
+            "total": 2,
+            "chart_status_counts": {
+              "delayed": 2
+            },
+            "cat_counts": {
+              "cat-01": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 2,
+                "status_counts": {
+                  "delayed": 2
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-03": 1,
+              "moc-06": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-06-30",
+                  "y": 1
+                },
+                {
+                  "x": "2025-07-15",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-01",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 2,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-10",
+          "panel": "panel-10",
+          "ata": [],
+          "analytics": {
+            "total": 8,
+            "chart_status_counts": {
+              "authority_approved": 1,
+              "delayed": 7
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-02": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 1,
+                "status_counts": {
+                  "authority_approved": 1
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-07": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-07-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-07-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-26",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-12-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-15",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 8,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 1,
+                "percentage": 12
+              },
+              "approved": {
+                "filled": 1,
+                "percentage": 12
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "project-07",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-08",
+      "statuses": [
+        "authority_approved",
+        "authority_review",
+        "to_be_issued",
+        "to_be_re-submitted",
+        "to_be_updated",
+        "unknown",
+        "status-01",
+        "status-02",
+        "status-03"
+      ],
+      "analytics": {
+        "total": 106,
+        "chart_status_counts": {
+          "authority_approved": 12,
+          "authority_review": 1,
+          "delayed": 46,
+          "expected": 39,
+          "to_be_re-submitted": 8
+        },
+        "cat_counts": {
+          "cat-01": 45,
+          "cat-02": 5,
+          "cat-03": 56
+        },
+        "publication": {
+          "issued": {
+            "total": 21,
+            "status_counts": {
+              "authority_approved": 12,
+              "authority_review": 1,
+              "to_be_re-submitted": 8
+            }
+          },
+          "not_issued": {
+            "total": 85,
+            "status_counts": {
+              "delayed": 46,
+              "expected": 39
+            }
+          }
+        },
+        "unissued_moc_counts": {
+          "moc-01": 23,
+          "moc-02": 15,
+          "moc-03": 6,
+          "moc-04": 5,
+          "moc-05": 3,
+          "moc-06": 1,
+          "moc-07": 4,
+          "moc-08": 9,
+          "moc-09": 10,
+          "moc-10": 9
+        },
+        "timeline": {
+          "scheduled": [
+            {
+              "x": "2025-08-28",
+              "y": 105
+            },
+            {
+              "x": "2025-09-15",
+              "y": 103
+            },
+            {
+              "x": "2025-11-03",
+              "y": 97
+            },
+            {
+              "x": "2025-11-15",
+              "y": 79
+            },
+            {
+              "x": "2025-11-21",
+              "y": 78
+            },
+            {
+              "x": "2025-11-24",
+              "y": 77
+            },
+            {
+              "x": "2025-12-30",
+              "y": 76
+            },
+            {
+              "x": "2026-01-01",
+              "y": 59
+            },
+            {
+              "x": "2026-01-05",
+              "y": 57
+            },
+            {
+              "x": "2026-02-23",
+              "y": 56
+            },
+            {
+              "x": "2026-02-28",
+              "y": 55
+            },
+            {
+              "x": "2026-03-01",
+              "y": 46
+            },
+            {
+              "x": "2026-04-01",
+              "y": 44
+            },
+            {
+              "x": "2026-05-01",
+              "y": 40
+            },
+            {
+              "x": "2026-05-04",
+              "y": 39
+            },
+            {
+              "x": "2026-07-15",
+              "y": 38
+            },
+            {
+              "x": "2026-07-20",
+              "y": 37
+            },
+            {
+              "x": "2026-09-07",
+              "y": 36
+            },
+            {
+              "x": "2026-09-15",
+              "y": 34
+            },
+            {
+              "x": "2026-09-30",
+              "y": 33
+            },
+            {
+              "x": "2026-10-01",
+              "y": 31
+            },
+            {
+              "x": "2026-10-16",
+              "y": 29
+            },
+            {
+              "x": "2026-11-01",
+              "y": 27
+            },
+            {
+              "x": "2026-12-09",
+              "y": 26
+            },
+            {
+              "x": "2026-12-14",
+              "y": 25
+            },
+            {
+              "x": "2027-02-07",
+              "y": 24
+            },
+            {
+              "x": "2027-03-05",
+              "y": 23
+            },
+            {
+              "x": "2027-04-01",
+              "y": 21
+            },
+            {
+              "x": "2027-05-01",
+              "y": 15
+            },
+            {
+              "x": "2027-07-01",
+              "y": 11
+            },
+            {
+              "x": "2027-08-16",
+              "y": 10
+            },
+            {
+              "x": "2027-09-01",
+              "y": 7
+            },
+            {
+              "x": "2027-10-01",
+              "y": 6
+            },
+            {
+              "x": "2027-11-01",
+              "y": 2
+            },
+            {
+              "x": "2027-11-15",
+              "y": 1
+            },
+            {
+              "x": "2027-11-20",
+              "y": 0
+            }
+          ],
+          "revised_scheduled": [
+            {
+              "x": "2025-09-15",
+              "y": 104
+            },
+            {
+              "x": "2025-11-03",
+              "y": 101
+            },
+            {
+              "x": "2025-11-15",
+              "y": 98
+            },
+            {
+              "x": "2025-11-21",
+              "y": 97
+            },
+            {
+              "x": "2025-12-15",
+              "y": 96
+            },
+            {
+              "x": "2026-02-27",
+              "y": 95
+            },
+            {
+              "x": "2026-02-28",
+              "y": 93
+            },
+            {
+              "x": "2026-03-01",
+              "y": 92
+            },
+            {
+              "x": "2026-03-30",
+              "y": 91
+            },
+            {
+              "x": "2026-04-01",
+              "y": 90
+            },
+            {
+              "x": "2026-04-15",
+              "y": 88
+            },
+            {
+              "x": "2026-04-25",
+              "y": 87
+            },
+            {
+              "x": "2026-04-27",
+              "y": 86
+            },
+            {
+              "x": "2026-04-30",
+              "y": 85
+            },
+            {
+              "x": "2026-05-01",
+              "y": 82
+            },
+            {
+              "x": "2026-05-15",
+              "y": 81
+            },
+            {
+              "x": "2026-05-20",
+              "y": 80
+            },
+            {
+              "x": "2026-05-30",
+              "y": 79
+            },
+            {
+              "x": "2026-06-01",
+              "y": 77
+            },
+            {
+              "x": "2026-07-02",
+              "y": 76
+            },
+            {
+              "x": "2026-07-03",
+              "y": 75
+            },
+            {
+              "x": "2026-07-04",
+              "y": 74
+            },
+            {
+              "x": "2026-07-05",
+              "y": 73
+            },
+            {
+              "x": "2026-07-06",
+              "y": 72
+            },
+            {
+              "x": "2026-07-08",
+              "y": 71
+            },
+            {
+              "x": "2026-07-15",
+              "y": 70
+            },
+            {
+              "x": "2026-07-30",
+              "y": 69
+            },
+            {
+              "x": "2026-08-01",
+              "y": 68
+            },
+            {
+              "x": "2026-08-10",
+              "y": 67
+            },
+            {
+              "x": "2026-08-15",
+              "y": 65
+            },
+            {
+              "x": "2026-08-20",
+              "y": 60
+            },
+            {
+              "x": "2026-09-01",
+              "y": 58
+            },
+            {
+              "x": "2026-09-15",
+              "y": 56
+            },
+            {
+              "x": "2026-09-30",
+              "y": 55
+            },
+            {
+              "x": "2026-10-01",
+              "y": 54
+            },
+            {
+              "x": "2026-10-02",
+              "y": 53
+            },
+            {
+              "x": "2026-10-03",
+              "y": 52
+            },
+            {
+              "x": "2026-10-15",
+              "y": 48
+            },
+            {
+              "x": "2026-10-16",
+              "y": 44
+            },
+            {
+              "x": "2026-11-01",
+              "y": 42
+            },
+            {
+              "x": "2026-11-10",
+              "y": 41
+            },
+            {
+              "x": "2026-11-15",
+              "y": 39
+            },
+            {
+              "x": "2026-11-30",
+              "y": 33
+            },
+            {
+              "x": "2027-02-01",
+              "y": 29
+            },
+            {
+              "x": "2027-02-15",
+              "y": 28
+            },
+            {
+              "x": "2027-02-28",
+              "y": 26
+            },
+            {
+              "x": "2027-03-05",
+              "y": 25
+            },
+            {
+              "x": "2027-03-15",
+              "y": 23
+            },
+            {
+              "x": "2027-03-19",
+              "y": 22
+            },
+            {
+              "x": "2027-04-01",
+              "y": 13
+            },
+            {
+              "x": "2027-04-09",
+              "y": 12
+            },
+            {
+              "x": "2027-04-16",
+              "y": 11
+            },
+            {
+              "x": "2027-05-01",
+              "y": 4
+            },
+            {
+              "x": "2027-09-30",
+              "y": 3
+            },
+            {
+              "x": "2027-10-07",
+              "y": 0
+            }
+          ],
+          "actual": [
+            {
+              "x": "2025-09-15",
+              "y": 104
+            },
+            {
+              "x": "2025-11-03",
+              "y": 103
+            },
+            {
+              "x": "2025-11-10",
+              "y": 102
+            },
+            {
+              "x": "2025-11-24",
+              "y": 100
+            },
+            {
+              "x": "2025-11-26",
+              "y": 99
+            },
+            {
+              "x": "2025-12-07",
+              "y": 98
+            },
+            {
+              "x": "2026-02-16",
+              "y": 97
+            },
+            {
+              "x": "2026-03-01",
+              "y": 96
+            },
+            {
+              "x": "2026-04-06",
+              "y": 94
+            },
+            {
+              "x": "2026-04-27",
+              "y": 93
+            },
+            {
+              "x": "2026-05-20",
+              "y": 92
+            },
+            {
+              "x": "2026-06-22",
+              "y": 91
+            },
+            {
+              "x": "2026-07-20",
+              "y": 90
+            },
+            {
+              "x": "2026-07-21",
+              "y": 89
+            },
+            {
+              "x": "2026-07-23",
+              "y": 87
+            },
+            {
+              "x": "2026-09-28",
+              "y": 86
+            },
+            {
+              "x": "2026-10-05",
+              "y": 85
+            },
+            {
+              "x": "2026-11-30",
+              "y": 85
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 85
+            }
+          ],
+          "last_actual": {
+            "x": "2026-10-05",
+            "y": 85
+          }
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 73,
+            "percentage": 69
+          },
+          "actual": {
+            "filled": 21,
+            "percentage": 20
+          },
+          "approved": {
+            "filled": 12,
+            "percentage": 11
+          }
+        }
+      },
+      "panels": [
+        {
+          "id": "row-01",
+          "panel": "panel-01",
+          "ata": [],
+          "analytics": {
+            "total": 8,
+            "chart_status_counts": {
+              "delayed": 2,
+              "expected": 6
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-03": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 8,
+                "status_counts": {
+                  "delayed": 2,
+                  "expected": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 5,
+              "moc-08": 2,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-01-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-04-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 3
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-03-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                },
+                {
+                  "x": "2027-02-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 8
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 8
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 4,
+                "percentage": 50
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-02",
+          "panel": "panel-02",
+          "ata": [],
+          "analytics": {
+            "total": 5,
+            "chart_status_counts": {
+              "authority_approved": 2,
+              "delayed": 3
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-02": 1,
+              "cat-03": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 2,
+                "status_counts": {
+                  "authority_approved": 2
+                }
+              },
+              "not_issued": {
+                "total": 3,
+                "status_counts": {
+                  "delayed": 3
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-04-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-08-20",
+                  "y": 1
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-03-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-07-20",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-20",
+                "y": 3
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 2,
+                "percentage": 40
+              },
+              "approved": {
+                "filled": 2,
+                "percentage": 40
+              }
+            }
+          }
+        },
+        {
+          "id": "row-03",
+          "panel": "panel-03",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "delayed": 4,
+              "expected": 2,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-03": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 1,
+                "status_counts": {
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 4,
+                  "expected": 2
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2026-01-01",
+                  "y": 2
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-06-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-08-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-15",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-15",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-06-22",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-06-22",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 71
+              },
+              "actual": {
+                "filled": 1,
+                "percentage": 14
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-04",
+          "panel": "panel-04",
+          "ata": [],
+          "analytics": {
+            "total": 10,
+            "chart_status_counts": {
+              "authority_approved": 3,
+              "delayed": 7
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-02": 4,
+              "cat-03": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 3,
+                "status_counts": {
+                  "authority_approved": 3
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-02": 2,
+              "moc-09": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-01-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-03-30",
+                  "y": 9
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 8
+                },
+                {
+                  "x": "2026-04-25",
+                  "y": 7
+                },
+                {
+                  "x": "2026-04-30",
+                  "y": 6
+                },
+                {
+                  "x": "2026-05-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-20",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-30",
+                  "y": 2
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 1
+                },
+                {
+                  "x": "2026-11-10",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-06",
+                  "y": 8
+                },
+                {
+                  "x": "2026-05-20",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2026-05-20",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 3,
+                "percentage": 30
+              },
+              "approved": {
+                "filled": 3,
+                "percentage": 30
+              }
+            }
+          }
+        },
+        {
+          "id": "row-05",
+          "panel": "panel-05",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "delayed": 3,
+              "expected": 6
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-03": 6
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 9,
+                "status_counts": {
+                  "delayed": 3,
+                  "expected": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 3,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-04-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-04",
+                  "y": 3
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-07-08",
+                  "y": 8
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-28",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-05",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 7,
+                "percentage": 78
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-06",
+          "panel": "panel-06",
+          "ata": [],
+          "analytics": {
+            "total": 4,
+            "chart_status_counts": {
+              "expected": 4
+            },
+            "cat_counts": {
+              "cat-03": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 4,
+                "status_counts": {
+                  "expected": 4
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-04": 1,
+              "moc-07": 3
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-12-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-02-28",
+                  "y": 2
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2027-02-28",
+                  "y": 3
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-07",
+          "panel": "panel-07",
+          "ata": [],
+          "analytics": {
+            "total": 13,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "authority_review": 1,
+              "delayed": 6,
+              "to_be_re-submitted": 2
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-03": 11
+            },
+            "publication": {
+              "issued": {
+                "total": 7,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "authority_review": 1,
+                  "to_be_re-submitted": 2
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-03": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-03",
+                  "y": 11
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 2
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-11-03",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-11-03",
+                  "y": 12
+                },
+                {
+                  "x": "2025-11-10",
+                  "y": 11
+                },
+                {
+                  "x": "2025-11-24",
+                  "y": 9
+                },
+                {
+                  "x": "2025-11-26",
+                  "y": 8
+                },
+                {
+                  "x": "2026-02-16",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-05",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-10-05",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 13,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 7,
+                "percentage": 54
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 31
+              }
+            }
+          }
+        },
+        {
+          "id": "row-08",
+          "panel": "panel-08",
+          "ata": [],
+          "analytics": {
+            "total": 15,
+            "chart_status_counts": {
+              "delayed": 8,
+              "expected": 7
+            },
+            "cat_counts": {
+              "cat-01": 6,
+              "cat-03": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 15,
+                "status_counts": {
+                  "delayed": 8,
+                  "expected": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-02": 6,
+              "moc-05": 1,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 13
+                },
+                {
+                  "x": "2025-11-24",
+                  "y": 12
+                },
+                {
+                  "x": "2026-01-05",
+                  "y": 10
+                },
+                {
+                  "x": "2026-02-23",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 5
+                },
+                {
+                  "x": "2027-08-16",
+                  "y": 4
+                },
+                {
+                  "x": "2027-09-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-11-15",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-20",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-15",
+                  "y": 13
+                },
+                {
+                  "x": "2026-08-20",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 15
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 15
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 8,
+                "percentage": 53
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-09",
+          "panel": "panel-09",
+          "ata": [],
+          "analytics": {
+            "total": 16,
+            "chart_status_counts": {
+              "delayed": 10,
+              "expected": 1,
+              "to_be_re-submitted": 5
+            },
+            "cat_counts": {
+              "cat-01": 8,
+              "cat-03": 8
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "to_be_re-submitted": 5
+                }
+              },
+              "not_issued": {
+                "total": 11,
+                "status_counts": {
+                  "delayed": 10,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 1,
+              "moc-03": 3,
+              "moc-05": 1,
+              "moc-06": 1,
+              "moc-07": 1,
+              "moc-08": 2,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-08-28",
+                  "y": 15
+                },
+                {
+                  "x": "2025-11-03",
+                  "y": 11
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-09-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-02-27",
+                  "y": 15
+                },
+                {
+                  "x": "2026-02-28",
+                  "y": 13
+                },
+                {
+                  "x": "2026-04-27",
+                  "y": 12
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 11
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 10
+                },
+                {
+                  "x": "2026-07-02",
+                  "y": 9
+                },
+                {
+                  "x": "2026-07-03",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-04",
+                  "y": 7
+                },
+                {
+                  "x": "2026-07-05",
+                  "y": 6
+                },
+                {
+                  "x": "2026-07-06",
+                  "y": 5
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-02",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-03",
+                  "y": 1
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-27",
+                  "y": 15
+                },
+                {
+                  "x": "2026-07-21",
+                  "y": 14
+                },
+                {
+                  "x": "2026-07-23",
+                  "y": 12
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 11
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 11
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 11
+                }
+              ],
+              "last_actual": {
+                "x": "2026-09-28",
+                "y": 11
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 15,
+                "percentage": 94
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 31
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-10",
+          "panel": "panel-10",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "delayed": 2,
+              "expected": 5
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-03": 3
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 2,
+                  "expected": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 1,
+              "moc-09": 3
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2026-01-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-10-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-09-01",
+                  "y": 5
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 2,
+                "percentage": 29
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "row-11",
+          "panel": "panel-11",
+          "ata": [],
+          "analytics": {
+            "total": 12,
+            "chart_status_counts": {
+              "authority_approved": 3,
+              "delayed": 1,
+              "expected": 8
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-03": 7
+            },
+            "publication": {
+              "issued": {
+                "total": 3,
+                "status_counts": {
+                  "authority_approved": 3
+                }
+              },
+              "not_issued": {
+                "total": 9,
+                "status_counts": {
+                  "delayed": 1,
+                  "expected": 8
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 2,
+              "moc-02": 2,
+              "moc-03": 1,
+              "moc-05": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-21",
+                  "y": 9
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-07-20",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-07",
+                  "y": 5
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 3
+                },
+                {
+                  "x": "2026-12-09",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-07",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-05",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-21",
+                  "y": 9
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 8
+                },
+                {
+                  "x": "2027-03-15",
+                  "y": 7
+                },
+                {
+                  "x": "2027-03-19",
+                  "y": 6
+                },
+                {
+                  "x": "2027-04-09",
+                  "y": 5
+                },
+                {
+                  "x": "2027-04-16",
+                  "y": 4
+                },
+                {
+                  "x": "2027-09-30",
+                  "y": 3
+                },
+                {
+                  "x": "2027-10-07",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-12-07",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-07",
+                "y": 9
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 4,
+                "percentage": 33
+              },
+              "actual": {
+                "filled": 3,
+                "percentage": 25
+              },
+              "approved": {
+                "filled": 3,
+                "percentage": 25
+              }
+            }
+          }
+        }
+      ],
+      "panel_groups": [
+        {
+          "id": "panel-01",
+          "panel": "panel-01",
+          "ata": [],
+          "analytics": {
+            "total": 8,
+            "chart_status_counts": {
+              "delayed": 2,
+              "expected": 6
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-03": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 8,
+                "status_counts": {
+                  "delayed": 2,
+                  "expected": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 5,
+              "moc-08": 2,
+              "moc-09": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-01-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-04-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 3
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-03-01",
+                  "y": 7
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                },
+                {
+                  "x": "2027-02-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 8
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 8
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 4,
+                "percentage": 50
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-02",
+          "panel": "panel-02",
+          "ata": [],
+          "analytics": {
+            "total": 5,
+            "chart_status_counts": {
+              "authority_approved": 2,
+              "delayed": 3
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-02": 1,
+              "cat-03": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 2,
+                "status_counts": {
+                  "authority_approved": 2
+                }
+              },
+              "not_issued": {
+                "total": 3,
+                "status_counts": {
+                  "delayed": 3
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-04-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-15",
+                  "y": 2
+                },
+                {
+                  "x": "2026-08-20",
+                  "y": 1
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-03-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-07-20",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 3
+                }
+              ],
+              "last_actual": {
+                "x": "2026-07-20",
+                "y": 3
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 2,
+                "percentage": 40
+              },
+              "approved": {
+                "filled": 2,
+                "percentage": 40
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-03",
+          "panel": "panel-03",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "delayed": 4,
+              "expected": 2,
+              "to_be_re-submitted": 1
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-03": 2
+            },
+            "publication": {
+              "issued": {
+                "total": 1,
+                "status_counts": {
+                  "to_be_re-submitted": 1
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 4,
+                  "expected": 2
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 2,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2026-01-01",
+                  "y": 2
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-06-01",
+                  "y": 6
+                },
+                {
+                  "x": "2026-08-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 3
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-15",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-15",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-06-22",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-06-22",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 5,
+                "percentage": 71
+              },
+              "actual": {
+                "filled": 1,
+                "percentage": 14
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-04",
+          "panel": "panel-04",
+          "ata": [],
+          "analytics": {
+            "total": 10,
+            "chart_status_counts": {
+              "authority_approved": 3,
+              "delayed": 7
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-02": 4,
+              "cat-03": 1
+            },
+            "publication": {
+              "issued": {
+                "total": 3,
+                "status_counts": {
+                  "authority_approved": 3
+                }
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-02": 2,
+              "moc-09": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-01-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-03-30",
+                  "y": 9
+                },
+                {
+                  "x": "2026-04-15",
+                  "y": 8
+                },
+                {
+                  "x": "2026-04-25",
+                  "y": 7
+                },
+                {
+                  "x": "2026-04-30",
+                  "y": 6
+                },
+                {
+                  "x": "2026-05-15",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-20",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-07-30",
+                  "y": 2
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 1
+                },
+                {
+                  "x": "2026-11-10",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-06",
+                  "y": 8
+                },
+                {
+                  "x": "2026-05-20",
+                  "y": 7
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": {
+                "x": "2026-05-20",
+                "y": 7
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 10,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 3,
+                "percentage": 30
+              },
+              "approved": {
+                "filled": 3,
+                "percentage": 30
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-05",
+          "panel": "panel-05",
+          "ata": [],
+          "analytics": {
+            "total": 9,
+            "chart_status_counts": {
+              "delayed": 3,
+              "expected": 6
+            },
+            "cat_counts": {
+              "cat-01": 3,
+              "cat-03": 6
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 9,
+                "status_counts": {
+                  "delayed": 3,
+                  "expected": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 3,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-04-01",
+                  "y": 5
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2026-05-04",
+                  "y": 3
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 1
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-07-08",
+                  "y": 8
+                },
+                {
+                  "x": "2026-10-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-28",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-05",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 7,
+                "percentage": 78
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-06",
+          "panel": "panel-06",
+          "ata": [],
+          "analytics": {
+            "total": 4,
+            "chart_status_counts": {
+              "expected": 4
+            },
+            "cat_counts": {
+              "cat-03": 4
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 4,
+                "status_counts": {
+                  "expected": 4
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-04": 1,
+              "moc-07": 3
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-12-30",
+                  "y": 3
+                },
+                {
+                  "x": "2026-02-28",
+                  "y": 2
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2027-02-28",
+                  "y": 3
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 4
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-07",
+          "panel": "panel-07",
+          "ata": [],
+          "analytics": {
+            "total": 13,
+            "chart_status_counts": {
+              "authority_approved": 4,
+              "authority_review": 1,
+              "delayed": 6,
+              "to_be_re-submitted": 2
+            },
+            "cat_counts": {
+              "cat-01": 2,
+              "cat-03": 11
+            },
+            "publication": {
+              "issued": {
+                "total": 7,
+                "status_counts": {
+                  "authority_approved": 4,
+                  "authority_review": 1,
+                  "to_be_re-submitted": 2
+                }
+              },
+              "not_issued": {
+                "total": 6,
+                "status_counts": {
+                  "delayed": 6
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-03": 2,
+              "moc-08": 1
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-03",
+                  "y": 11
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 2
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-11-03",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2025-12-15",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-15",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-11-03",
+                  "y": 12
+                },
+                {
+                  "x": "2025-11-10",
+                  "y": 11
+                },
+                {
+                  "x": "2025-11-24",
+                  "y": 9
+                },
+                {
+                  "x": "2025-11-26",
+                  "y": 8
+                },
+                {
+                  "x": "2026-02-16",
+                  "y": 7
+                },
+                {
+                  "x": "2026-10-05",
+                  "y": 6
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 6
+                }
+              ],
+              "last_actual": {
+                "x": "2026-10-05",
+                "y": 6
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 13,
+                "percentage": 100
+              },
+              "actual": {
+                "filled": 7,
+                "percentage": 54
+              },
+              "approved": {
+                "filled": 4,
+                "percentage": 31
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-08",
+          "panel": "panel-08",
+          "ata": [],
+          "analytics": {
+            "total": 15,
+            "chart_status_counts": {
+              "delayed": 8,
+              "expected": 7
+            },
+            "cat_counts": {
+              "cat-01": 6,
+              "cat-03": 9
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 15,
+                "status_counts": {
+                  "delayed": 8,
+                  "expected": 7
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 4,
+              "moc-02": 6,
+              "moc-05": 1,
+              "moc-08": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-11-15",
+                  "y": 13
+                },
+                {
+                  "x": "2025-11-24",
+                  "y": 12
+                },
+                {
+                  "x": "2026-01-05",
+                  "y": 10
+                },
+                {
+                  "x": "2026-02-23",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-12-14",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 5
+                },
+                {
+                  "x": "2027-08-16",
+                  "y": 4
+                },
+                {
+                  "x": "2027-09-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-11-15",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-20",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-08-15",
+                  "y": 13
+                },
+                {
+                  "x": "2026-08-20",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-15",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 15
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 15
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 8,
+                "percentage": 53
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-09",
+          "panel": "panel-09",
+          "ata": [],
+          "analytics": {
+            "total": 16,
+            "chart_status_counts": {
+              "delayed": 10,
+              "expected": 1,
+              "to_be_re-submitted": 5
+            },
+            "cat_counts": {
+              "cat-01": 8,
+              "cat-03": 8
+            },
+            "publication": {
+              "issued": {
+                "total": 5,
+                "status_counts": {
+                  "to_be_re-submitted": 5
+                }
+              },
+              "not_issued": {
+                "total": 11,
+                "status_counts": {
+                  "delayed": 10,
+                  "expected": 1
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-02": 1,
+              "moc-03": 3,
+              "moc-05": 1,
+              "moc-06": 1,
+              "moc-07": 1,
+              "moc-08": 2,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-08-28",
+                  "y": 15
+                },
+                {
+                  "x": "2025-11-03",
+                  "y": 11
+                },
+                {
+                  "x": "2026-03-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 7
+                },
+                {
+                  "x": "2027-05-01",
+                  "y": 4
+                },
+                {
+                  "x": "2027-07-01",
+                  "y": 2
+                },
+                {
+                  "x": "2027-09-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-11-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-02-27",
+                  "y": 15
+                },
+                {
+                  "x": "2026-02-28",
+                  "y": 13
+                },
+                {
+                  "x": "2026-04-27",
+                  "y": 12
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 11
+                },
+                {
+                  "x": "2026-06-01",
+                  "y": 10
+                },
+                {
+                  "x": "2026-07-02",
+                  "y": 9
+                },
+                {
+                  "x": "2026-07-03",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-04",
+                  "y": 7
+                },
+                {
+                  "x": "2026-07-05",
+                  "y": 6
+                },
+                {
+                  "x": "2026-07-06",
+                  "y": 5
+                },
+                {
+                  "x": "2026-08-10",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-01",
+                  "y": 3
+                },
+                {
+                  "x": "2026-10-02",
+                  "y": 2
+                },
+                {
+                  "x": "2026-10-03",
+                  "y": 1
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-04-27",
+                  "y": 15
+                },
+                {
+                  "x": "2026-07-21",
+                  "y": 14
+                },
+                {
+                  "x": "2026-07-23",
+                  "y": 12
+                },
+                {
+                  "x": "2026-09-28",
+                  "y": 11
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 11
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 11
+                }
+              ],
+              "last_actual": {
+                "x": "2026-09-28",
+                "y": 11
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 15,
+                "percentage": 94
+              },
+              "actual": {
+                "filled": 5,
+                "percentage": 31
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-10",
+          "panel": "panel-10",
+          "ata": [],
+          "analytics": {
+            "total": 7,
+            "chart_status_counts": {
+              "delayed": 2,
+              "expected": 5
+            },
+            "cat_counts": {
+              "cat-01": 4,
+              "cat-03": 3
+            },
+            "publication": {
+              "issued": {
+                "total": 0,
+                "status_counts": {}
+              },
+              "not_issued": {
+                "total": 7,
+                "status_counts": {
+                  "delayed": 2,
+                  "expected": 5
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 3,
+              "moc-04": 1,
+              "moc-09": 3
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2026-01-01",
+                  "y": 1
+                },
+                {
+                  "x": "2027-10-01",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2026-09-01",
+                  "y": 5
+                },
+                {
+                  "x": "2027-04-01",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 7
+                }
+              ],
+              "last_actual": null
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 2,
+                "percentage": 29
+              },
+              "actual": {
+                "filled": 0,
+                "percentage": 0
+              },
+              "approved": {
+                "filled": 0,
+                "percentage": 0
+              }
+            }
+          }
+        },
+        {
+          "id": "panel-11",
+          "panel": "panel-11",
+          "ata": [],
+          "analytics": {
+            "total": 12,
+            "chart_status_counts": {
+              "authority_approved": 3,
+              "delayed": 1,
+              "expected": 8
+            },
+            "cat_counts": {
+              "cat-01": 5,
+              "cat-03": 7
+            },
+            "publication": {
+              "issued": {
+                "total": 3,
+                "status_counts": {
+                  "authority_approved": 3
+                }
+              },
+              "not_issued": {
+                "total": 9,
+                "status_counts": {
+                  "delayed": 1,
+                  "expected": 8
+                }
+              }
+            },
+            "unissued_moc_counts": {
+              "moc-01": 2,
+              "moc-02": 2,
+              "moc-03": 1,
+              "moc-05": 1,
+              "moc-09": 1,
+              "moc-10": 2
+            },
+            "timeline": {
+              "scheduled": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-21",
+                  "y": 9
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 8
+                },
+                {
+                  "x": "2026-07-15",
+                  "y": 7
+                },
+                {
+                  "x": "2026-07-20",
+                  "y": 6
+                },
+                {
+                  "x": "2026-09-07",
+                  "y": 5
+                },
+                {
+                  "x": "2026-09-30",
+                  "y": 4
+                },
+                {
+                  "x": "2026-10-16",
+                  "y": 3
+                },
+                {
+                  "x": "2026-12-09",
+                  "y": 2
+                },
+                {
+                  "x": "2027-02-07",
+                  "y": 1
+                },
+                {
+                  "x": "2027-03-05",
+                  "y": 0
+                }
+              ],
+              "revised_scheduled": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-11-21",
+                  "y": 9
+                },
+                {
+                  "x": "2026-05-01",
+                  "y": 8
+                },
+                {
+                  "x": "2027-03-15",
+                  "y": 7
+                },
+                {
+                  "x": "2027-03-19",
+                  "y": 6
+                },
+                {
+                  "x": "2027-04-09",
+                  "y": 5
+                },
+                {
+                  "x": "2027-04-16",
+                  "y": 4
+                },
+                {
+                  "x": "2027-09-30",
+                  "y": 3
+                },
+                {
+                  "x": "2027-10-07",
+                  "y": 0
+                }
+              ],
+              "actual": [
+                {
+                  "x": "2025-09-15",
+                  "y": 10
+                },
+                {
+                  "x": "2025-12-07",
+                  "y": 9
+                },
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "today": [
+                {
+                  "x": "2026-11-30",
+                  "y": 9
+                }
+              ],
+              "last_actual": {
+                "x": "2025-12-07",
+                "y": 9
+              }
+            },
+            "performance": {
+              "scheduled": {
+                "filled": 4,
+                "percentage": 33
+              },
+              "actual": {
+                "filled": 3,
+                "percentage": 25
+              },
+              "approved": {
+                "filled": 3,
+                "percentage": 25
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "project-09",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-10",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-11",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-12",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-13",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-14",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-15",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-16",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-17",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-18",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-19",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-20",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-21",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    },
+    {
+      "id": "project-22",
+      "statuses": [
+        "unknown"
+      ],
+      "analytics": {
+        "total": 0,
+        "chart_status_counts": {},
+        "cat_counts": {},
+        "publication": {
+          "issued": {
+            "total": 0,
+            "status_counts": {}
+          },
+          "not_issued": {
+            "total": 0,
+            "status_counts": {}
+          }
+        },
+        "unissued_moc_counts": {},
+        "timeline": {
+          "scheduled": [],
+          "revised_scheduled": [],
+          "actual": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "today": [
+            {
+              "x": "2026-11-30",
+              "y": 0
+            }
+          ],
+          "last_actual": null
+        },
+        "performance": {
+          "scheduled": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "actual": {
+            "filled": 0,
+            "percentage": 0
+          },
+          "approved": {
+            "filled": 0,
+            "percentage": 0
+          }
+        }
+      },
+      "panels": [],
+      "panel_groups": []
+    }
+  ]
+}
