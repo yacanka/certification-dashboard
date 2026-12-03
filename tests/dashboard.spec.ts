@@ -28,6 +28,7 @@ test('opens the published snapshot, switches projects and focuses on scoped data
   ).toBeFocused()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Tüm paneller · 5 belge')
   await expect(page.getByRole('img', { name: 'Burndown grafiği' })).toBeVisible()
+  await expect(page.locator('.chart-section + .breakdown')).toBeVisible()
 
   await page.getByRole('button', { name: 'Panel 01', exact: true }).focus()
   await page.keyboard.press('Enter')
@@ -89,6 +90,7 @@ test('preserves the layout and panel interaction in mobile dark mode', async ({ 
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375)
   await page.getByRole('link', { name: 'Proje 01' }).click()
   await expect(page.getByRole('img', { name: 'CAT dağılım grafiği' })).toBeVisible()
+  await expect(page.locator('.chart-section + .breakdown')).toBeVisible()
   await page.getByRole('button', { name: 'Panel 02', exact: true }).click()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Panel 02 · 3 belge')
   expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(375)

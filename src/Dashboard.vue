@@ -146,6 +146,9 @@ onUnmounted(() => window.removeEventListener('hashchange', readLocation))
             >Seçimi temizle</NButton
           >
         </div>
+        <section class="chart-section" aria-label="Grafikler">
+          <Charts :analytics="analytics" :statuses="project.statuses" />
+        </section>
         <PanelBreakdown
           :project="project"
           :mode="mode"
@@ -153,9 +156,6 @@ onUnmounted(() => window.removeEventListener('hashchange', readLocation))
           @select="toggleRow"
           @update:mode="changeMode"
         />
-        <section class="chart-section" aria-label="Grafikler">
-          <Charts :analytics="analytics" :statuses="project.statuses" />
-        </section>
       </template>
       <p v-if="state === 'ready' && snapshot" class="report-stamp">
         Rapor tarihi <time :datetime="snapshot.generated_at">{{ stamp }}</time>
