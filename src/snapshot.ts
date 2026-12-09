@@ -38,8 +38,11 @@ export interface PanelRow {
   analytics: Analytics
 }
 
+const demoProjectName = 'Proje İspanya'
+
 export interface Project {
   id: string
+  display_name?: typeof demoProjectName
   statuses: string[]
   analytics: Analytics
   panels: PanelRow[]
@@ -102,8 +105,10 @@ export function parseSnapshot(value: unknown): Snapshot {
 }
 
 function isProject(value: unknown): value is Project {
+  const fields = ['id', 'statuses', 'analytics', 'panels', 'panel_groups'] as const
   if (
-    !hasFields(value, ['id', 'statuses', 'analytics', 'panels', 'panel_groups']) ||
+    !(hasFields(value, fields) ||
+      (hasFields(value, [...fields, 'display_name']) && value.display_name === demoProjectName)) ||
     !matches(value.id, projectAlias) ||
     !isArrayOf(value.statuses, isStatus) ||
     !isAnalytics(value.analytics) ||
@@ -249,7 +254,7 @@ function isRecord(value: unknown): value is Record<string, unknown> {
   return value !== null && typeof value === 'object' && !Array.isArray(value)
 }
 
-function hasFields<K extends string>(value: unknown, keys: K[]): value is Record<K, unknown> {
+function hasFields<K extends string>(value: unknown, keys: readonly K[]): value is Record<K, unknown> {
   return (
     isRecord(value) &&
     Object.keys(value).length === keys.length &&

@@ -22,7 +22,7 @@ const theme = useThemeVars()
         class="project-card"
       >
         <img :src="mountainSky" alt="" decoding="async" />
-        <span class="project-label">{{ projectLabel(project.id) }}</span>
+        <span class="project-label">{{ projectLabel(project) }}</span>
       </NButton>
     </div>
   </section>

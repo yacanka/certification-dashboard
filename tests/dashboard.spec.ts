@@ -8,11 +8,14 @@ test('opens the published snapshot, switches projects and focuses on scoped data
 }) => {
   const errors: Error[] = []
   page.on('pageerror', (error) => errors.push(error))
-  await page.route(snapshotPath, (route) => route.fulfill({ json: syntheticSnapshot() }))
+  const snapshot = syntheticSnapshot()
+  Object.assign(snapshot.projects[0], { display_name: 'Proje İspanya' })
+  await page.route(snapshotPath, (route) => route.fulfill({ json: snapshot }))
   await page.goto('./')
   await expect(page.getByRole('heading', { name: 'Certification Dashboard' })).toBeVisible()
   await expect(page.locator('time')).toHaveText('30.11.2026 04:30')
-  const first = page.getByRole('link', { name: 'Proje 01', exact: true })
+  const first = page.getByRole('link', { name: 'Proje İspanya', exact: true })
+  await expect(first).toHaveAttribute('href', '#project-01')
   await expect(page.locator('.project-card')).toHaveCount(2)
   await expect
     .poll(() => first.locator('img').evaluate((img) => (img as HTMLImageElement).naturalWidth))
@@ -24,7 +27,7 @@ test('opens the published snapshot, switches projects and focuses on scoped data
   )
   await first.press('Enter')
   await expect(
-    page.getByRole('heading', { name: 'Proje 01 · Certification Dashboard' })
+    page.getByRole('heading', { name: 'Proje İspanya · Certification Dashboard' })
   ).toBeFocused()
   await expect(page.getByLabel('Grafik kapsamı')).toHaveText('Tüm paneller · 5 belge')
   await expect(page.getByRole('img', { name: 'Burndown grafiği' })).toBeVisible()

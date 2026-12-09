@@ -117,7 +117,7 @@ onUnmounted(() => window.removeEventListener('hashchange', readLocation))
     <div class="workspace">
       <header v-if="project || state !== 'ready' || !snapshot?.projects.length" class="site-header">
         <h1 id="project-title" tabindex="-1">
-          {{ project ? projectLabel(project.id) + ' · ' : '' }}Certification Dashboard
+          {{ project ? projectLabel(project) + ' · ' : '' }}Certification Dashboard
         </h1>
         <NButton v-if="project" tag="a" href="#" tertiary>Proje seçimi</NButton>
       </header>

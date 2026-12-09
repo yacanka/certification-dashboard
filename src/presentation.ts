@@ -1,3 +1,5 @@
+import type { Project } from './snapshot'
+
 const statuses: Record<string, { name: string; color: string }> = {
   to_be_issued: { name: 'In Design', color: '#94a3b8' },
   expected: { name: 'In Design', color: '#94a3b8' },
@@ -29,8 +31,8 @@ export function dateLabel(date: string) {
   return date.split('-').reverse().join('.')
 }
 
-export function projectLabel(code: string) {
-  return `Proje ${code.slice('project-'.length)}`
+export function projectLabel({ id, display_name }: Project) {
+  return display_name ?? `Proje ${id.slice('project-'.length)}`
 }
 
 export function panelLabel(code: string) {

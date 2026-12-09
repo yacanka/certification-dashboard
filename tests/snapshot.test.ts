@@ -39,7 +39,12 @@ test('rejects malformed aliases, invalid dates and invalid numeric data', () => 
 })
 
 test('rejects identifying fields before publication', () => {
-  for (const extra of [{ name: 'project name' }, { family: 'family' }, { documents: [] }]) {
+  for (const extra of [
+    { name: 'project name' },
+    { display_name: 'project name' },
+    { family: 'family' },
+    { documents: [] }
+  ]) {
     const snapshot = syntheticSnapshot()
     Object.assign(snapshot.projects[0], extra)
     assert.throws(() => parseSnapshot(snapshot), /invalid/i)
@@ -47,4 +52,13 @@ test('rejects identifying fields before publication', () => {
   const snapshot = syntheticSnapshot()
   Object.assign(snapshot.projects[0].analytics, { document_no: 'DOC-01' })
   assert.throws(() => parseSnapshot(snapshot), /invalid/i)
+})
+
+test('preserves the approved demo display name on its project', () => {
+  const snapshot = syntheticSnapshot()
+  Object.assign(snapshot.projects[0], { display_name: 'Proje İspanya' })
+
+  const { projects } = parseSnapshot(snapshot)
+  assert.equal(projects[0].display_name, 'Proje İspanya')
+  assert.equal(projects[1].display_name, undefined)
 })
