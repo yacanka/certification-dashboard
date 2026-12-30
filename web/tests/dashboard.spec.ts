@@ -1,10 +1,10 @@
 import { test, expect } from '@playwright/test'
 import { pathToFileURL } from 'node:url'
-import { readFileSync } from 'node:fs'
+import { readFileSync, writeFileSync } from 'node:fs'
 
 const file = pathToFileURL('dist/certification-dashboard.html')
 for (const width of [1440, 390]) {
-  test('offline dashboard at ' + width + 'px', async ({ page, context }) => {
+  test('offline dashboard at ' + width + 'px', async ({ page, context }, testInfo) => {
     const errors: string[] = []
     page.on('pageerror', (error) => errors.push(error.message))
     page.on('request', (request) => {
@@ -16,12 +16,17 @@ for (const width of [1440, 390]) {
     if (width === 390) {
       const html = readFileSync(file, 'utf8')
       const macro = html.slice(html.indexOf('<iframe'), html.indexOf('</body>'))
-      await page.setContent(
+      // Navigate to real host markup instead of sending a megabyte through page.evaluate.
+      const host = testInfo.outputPath('macro-host.html')
+      writeFileSync(
+        host,
         '<style>body{margin:0}button{display:none}</style><div id="host">Confluence</div>' + macro
       )
+      await page.goto(pathToFileURL(host).href)
       await expect(page.locator('#host')).toHaveText('Confluence')
     } else await page.goto(file.href)
     const app = page.frameLocator('iframe')
+    await expect(app.locator('.project-artwork img')).toHaveJSProperty('naturalWidth', 1)
     await app.getByRole('button', { name: 'Other Projects' }).click()
     await expect(app.getByText('Example </script>', { exact: false })).toBeVisible()
     expect(await app.locator('body').evaluate(() => Reflect.has(window, 'injected'))).toBe(false)

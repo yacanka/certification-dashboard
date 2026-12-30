@@ -7,7 +7,6 @@ const demo = () => JSON.parse(readFileSync(new URL('./demo.json', import.meta.ur
 test('accepts scoped analytics, empty projects, artwork and labels with markup as text', () => {
   const data = demo()
   const key = 'img-' + 'a'.repeat(28)
-  data.artwork[key] = Buffer.from('RIFF1234WEBP').toString('base64')
   data.projects[0].selection.artwork = key
   const result = validate(data)
   assert.equal(result.projects.length, 3)
