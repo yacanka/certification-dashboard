@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  --app-content-max-width: 1680px;
+  --app-gutter: clamp(12px, 2vw, 24px);
+  --app-modal-gutter: 12px;
+}
+
+:root,
+:root body {
+  font-family: var(--app-font-family, system-ui);
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  min-height: 100%;
+  min-width: 0;
+  width: 100%;
+}
+
+body,
+#app {
+  min-height: 100dvh;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.app-modal {
+  max-height: calc(100dvh - (2 * var(--app-modal-gutter)));
+  max-width: calc(100vw - (2 * var(--app-modal-gutter)));
+  overflow: auto;
+  width: min(720px, calc(100vw - (2 * var(--app-modal-gutter))));
+}
+
+.app-modal--small {
+  width: min(560px, calc(100vw - 24px));
+}

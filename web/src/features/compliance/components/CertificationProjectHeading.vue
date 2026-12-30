@@ -1,0 +1,83 @@
+<script setup lang="ts">
+import { ArrowLeft24Regular, Settings24Regular } from '@vicons/fluent'
+import CertificationPageHeader from './CertificationPageHeader.vue'
+import { monthIntervals, type useDashboardSettings } from '../composables/dashboardSettings'
+
+const toggles = [
+  { key: 'showRemaining', label: 'Bugün kalan dokümanları göster' },
+  { key: 'showTc', label: 'TC hedef tarihini göster' },
+  { key: 'showStc', label: 'STC hedef tarihini göster' }
+] as const
+const intervals = monthIntervals.map((value) => ({
+  value,
+  label: value ? String(value) + ' ay' : 'Otomatik'
+}))
+
+defineEmits<{ back: [] }>()
+defineProps<{
+  projectName: string
+  settings: ReturnType<typeof useDashboardSettings>
+}>()
+</script>
+
+<template>
+  <CertificationPageHeader :title="projectName + ' · Certification Dashboard'">
+    <n-button tertiary @click="$emit('back')"
+      ><template #icon><ArrowLeft24Regular aria-hidden="true" /></template>Proje seçimi</n-button
+    >
+    <n-button tertiary aria-haspopup="dialog" @click="settings.state.open = true">
+      <template #icon><Settings24Regular aria-hidden="true" /></template>
+      Ayarlar
+    </n-button>
+    <n-modal
+      v-model:show="settings.state.open"
+      preset="card"
+      title="Dashboard ayarları"
+      aria-label="Dashboard ayarları"
+      style="width: min(420px, calc(100vw - 32px))"
+    >
+      <n-flex vertical :size="12">
+        <n-flex align="center" justify="space-between" :wrap="false">
+          <span id="slice-labels">Pasta grafiklerde değerleri göster</span>
+          <n-switch
+            aria-labelledby="slice-labels"
+            :value="settings.state.showSliceLabels"
+            :disabled="settings.state.busy"
+            @update:value="settings.setSliceLabels"
+          />
+        </n-flex>
+        <n-flex
+          v-for="item in toggles"
+          :key="item.key"
+          align="center"
+          justify="space-between"
+          :wrap="false"
+        >
+          <span :id="item.key">{{ item.label }}</span>
+          <n-switch
+            :aria-labelledby="item.key"
+            :value="settings.state[item.key]"
+            :disabled="settings.state.busy"
+            @update:value="settings.update({ [item.key]: $event })"
+          />
+        </n-flex>
+        <n-flex align="center" justify="space-between" :wrap="false">
+          <span id="timeline-interval">Burndown tarih aralığı</span>
+          <n-select
+            aria-labelledby="timeline-interval"
+            style="width: 132px"
+            :options="intervals"
+            :value="settings.state.monthInterval"
+            :disabled="settings.state.busy"
+            @update:value="settings.update({ monthInterval: $event })"
+          />
+        </n-flex>
+        <n-text depth="3">Bu ayarlar {{ projectName }} için bu oturumda saklanır.</n-text>
+        <slot name="viewer-settings" />
+        <n-alert v-if="settings.state.error" type="warning" role="alert">{{
+          settings.state.error
+        }}</n-alert>
+      </n-flex>
+    </n-modal>
+  </CertificationPageHeader>
+</template>

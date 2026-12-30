@@ -3,3 +3,9 @@
 /playwright-report/
 /test-results/
 .DS_Store
+/web/node_modules/
+/web/dist/
+/web/test-results/
+/web/playwright-report/
+**/certification-dashboard-web*.json
+**/certification-dashboard*.html
